@@ -47,8 +47,9 @@ Some skills come from other authors. They are referenced here with their source,
 | `codebase-design` | [mattpocock/skills](https://github.com/mattpocock/skills) by Matt Pocock |
 | `grill-me` | [mattpocock/skills](https://github.com/mattpocock/skills) by Matt Pocock |
 | `grilling` | [mattpocock/skills](https://github.com/mattpocock/skills) by Matt Pocock |
+| `i-have-adhd` | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) by Ayoub Ghriss |
 | `implement` | [mattpocock/skills](https://github.com/mattpocock/skills) by Matt Pocock |
 | `tdd` | [mattpocock/skills](https://github.com/mattpocock/skills) by Matt Pocock |
 | `teach` | [mattpocock/skills](https://github.com/mattpocock/skills) by Matt Pocock |
 
-The remaining skills — `contract-stubs`, `cut-fluff`, `docblocks`, `explain`, `i-have-adhd` — are my own work. The skills from Matt Pocock were installed from his repo and can contain local edits.
+The remaining skills — `contract-stubs`, `cut-fluff`, `docblocks`, `explain` — are my own work. The skills from Matt Pocock were installed from his repo and can contain local edits.
