@@ -1,6 +1,6 @@
 # Agents
 
-Personal agent instructions (`AGENTS.md`) and skills for AI coding assistants (Kimi Code, Claude Code, and compatible tools).
+Personal agent instructions (`AGENTS.md`) and skills for AI assistants (Kimi Code, Claude Code, and compatible tools).
 
 ## Contents
 
