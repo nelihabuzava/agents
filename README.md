@@ -11,6 +11,7 @@ Personal agent instructions (`AGENTS.md`) and skills for AI coding assistants (K
 
 | Skill | What it does |
 |---|---|
+| `analiz-obligacii` | Analyze a bond for purchase on the Belarusian market: profitability, issuer, registry checks, pitfalls. |
 | `code-review` | Review a diff on two axes: standards and spec. |
 | `codebase-design` | Shared vocabulary for module design: depth, seams, interfaces. |
 | `contract-stubs` | Write contracts (DTOs, interfaces, stubs) in code before TDD. |
