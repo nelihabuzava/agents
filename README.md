@@ -19,11 +19,16 @@ Personal agent instructions (`AGENTS.md`) and skills for AI coding assistants (K
 | `cut-fluff` | Remove filler from docs and comments, write in STE. |
 | `docblocks` | Write docblocks that tell intent, like manual entries. |
 | `explain` | Explain a topic in plain words, with pictures and examples. |
+| `implement` | Implement work from a spec or tickets. Uses `tdd`, `docblocks`, `cut-fluff`, `code-review`. |
+| `tdd` | Test-driven development, the red phase. Uses `contract-stubs`, `codebase-design`, `code-review`. |
+
+### General
+
+| Skill | What it does |
+|---|---|
 | `grill-me` | Entry point: a relentless interview to sharpen a plan. Calls `grilling`. |
 | `grilling` | The interview engine behind `grill-me`. |
 | `i-have-adhd` | Shape output for a reader with ADHD. |
-| `implement` | Implement work from a spec or tickets. Uses `tdd`, `docblocks`, `cut-fluff`, `code-review`. |
-| `tdd` | Test-driven development, the red phase. Uses `contract-stubs`, `codebase-design`, `code-review`. |
 | `teach` | Teach the user a topic over multiple sessions. |
 
 ### Finances
