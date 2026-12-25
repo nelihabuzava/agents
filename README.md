@@ -51,7 +51,7 @@ To update, pull this repo. The symlinks do not change.
 
 ## Credits
 
-Some skills come from other authors. They are referenced here with their source, and they keep their original meaning.
+Some skills come from other authors. They are referenced here with their source. The original skills can contain local edits.
 
 | Skill | Source |
 |---|---|
@@ -63,5 +63,3 @@ Some skills come from other authors. They are referenced here with their source,
 | `implement` | [mattpocock/skills](https://github.com/mattpocock/skills) by Matt Pocock |
 | `tdd` | [mattpocock/skills](https://github.com/mattpocock/skills) by Matt Pocock |
 | `teach` | [mattpocock/skills](https://github.com/mattpocock/skills) by Matt Pocock |
-
-The remaining skills — `contract-stubs`, `cut-fluff`, `docblocks`, `explain` — are my own work. The skills from Matt Pocock were installed from his repo and can contain local edits.
