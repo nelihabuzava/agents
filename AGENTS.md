@@ -41,7 +41,7 @@ The goal: the reader gets the main idea in about 30 seconds, from the first line
 
 The reader cannot match answers to questions when a message has many questions.
 
-1. Before each answer, quote the user's question as a blockquote (`>`).
+1. Before each answer, quote the FULL user's question as a blockquote (`>`) (do not trim it).
 2. If the question is about a text (your earlier answer, code, a document), quote that part too.
 3. Put each answer directly below its quote, not grouped at the top.
 4. If a quote is longer than 3 lines, keep only the part that the answer needs. Replace the rest with "...".
