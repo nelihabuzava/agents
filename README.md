@@ -28,6 +28,7 @@ Personal agent instructions (`AGENTS.md`) and skills for AI assistants (Kimi Cod
 | `cut-fluff` | Remove filler from docs and comments, write in STE. |
 | `docblocks` | Write docblocks that tell intent, like manual entries. |
 | `explain` | Explain a topic in plain words, with pictures and examples. |
+| `guideme` | Guide the user to write the code themselves: an implementation guide, not code. |
 | `implement` | Implement work from a spec or tickets. Uses `tdd`, `docblocks`, `cut-fluff`, `code-review`. |
 | `tdd` | Test-driven development, the red phase. Uses `contract-stubs`, `codebase-design`, `code-review`. |
 
@@ -59,6 +60,7 @@ Some skills come from other authors. They are referenced here with their source.
 | `codebase-design` | [mattpocock/skills](https://github.com/mattpocock/skills) by Matt Pocock |
 | `grill-me` | [mattpocock/skills](https://github.com/mattpocock/skills) by Matt Pocock |
 | `grilling` | [mattpocock/skills](https://github.com/mattpocock/skills) by Matt Pocock |
+| `guideme` | [sem-skills](https://github.com/SemyonSinchenko/sem-skills) by Semyon Sinchenko |
 | `i-have-adhd` | [ayghri/i-have-adhd](https://github.com/ayghri/i-have-adhd) by Ayoub Ghriss |
 | `implement` | [mattpocock/skills](https://github.com/mattpocock/skills) by Matt Pocock |
 | `tdd` | [mattpocock/skills](https://github.com/mattpocock/skills) by Matt Pocock |
